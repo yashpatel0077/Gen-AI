@@ -1,0 +1,10 @@
+pip install -U huggingface_hub
+python3 -m pip install -U huggingface_hub
+pip show huggingface_hub
+python3 -m huggingface_hub.hf_api login
+
+find ~/.local/bin -name huggingface-cli
+export PATH=$PATH:~/.local/bin
+huggingface-cli login
+
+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
