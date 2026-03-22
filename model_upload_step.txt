@@ -7,4 +7,4 @@ find ~/.local/bin -name huggingface-cli
 export PATH=$PATH:~/.local/bin
 huggingface-cli login
 
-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
+// your secret key
